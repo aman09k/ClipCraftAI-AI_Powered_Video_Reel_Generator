@@ -4,12 +4,12 @@ Transform your images and text descriptions into engaging video reels with ClipC
 
 ## Features
 
-- 📸 **Image Upload**: Upload multiple images in sequence to create your reel
-- ✍️ **Text Description**: Add custom descriptions for your videos
-- 🎬 **Auto Video Generation**: Automatic conversion from images to video using FFmpeg
-- 🔊 **Text-to-Speech**: Generate audio narration from text descriptions
-- 🎨 **Gallery View**: Browse and view all your generated reels
-- 🆔 **UUID Organization**: Unique ID for each project ensuring organized storage
+-  **Image Upload**: Upload multiple images in sequence to create your reel
+-  **Text Description**: Add custom descriptions for your videos
+-  **Auto Video Generation**: Automatic conversion from images to video using FFmpeg
+-  **Text-to-Speech**: Generate audio narration from text descriptions
+-  **Gallery View**: Browse and view all your generated reels
+-  **UUID Organization**: Unique ID for each project ensuring organized storage
 
 ## Tech Stack
 
